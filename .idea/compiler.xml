@@ -3,6 +3,7 @@
   <component name="CompilerConfiguration">
     <bytecodeTargetLevel target="11">
       <module name="LoanCalculator.core.n" target="17" />
+      <module name="LoanCalculator.core.ui" target="17" />
       <module name="LoanCalculator.data.auth" target="17" />
       <module name="LoanCalculator.data.auth.main" target="17" />
       <module name="LoanCalculator.data.auth.test" target="17" />
@@ -13,5 +14,12 @@
       <module name="LoanCalculator.feature.main.api" target="17" />
       <module name="LoanCalculator.feature.main.impl" target="17" />
     </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="LoanCalculator.core.network.api" options="-proc:none" />
+      <module name="LoanCalculator.core.network.api.main" options="-proc:none" />
+      <module name="LoanCalculator.core.network.api.test" options="-proc:none" />
+    </option>
   </component>
 </project>

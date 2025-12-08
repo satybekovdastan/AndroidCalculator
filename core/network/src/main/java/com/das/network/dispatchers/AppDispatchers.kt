@@ -1,4 +1,4 @@
-package com.example.loancalculator.common.dispatchers
+package com.das.network.dispatchers
 
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers

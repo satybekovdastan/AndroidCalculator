@@ -62,6 +62,7 @@ dependencies {
 
     implementation(project(":core:network:api"))
     implementation(project(":core:cache"))
+    implementation(project(":core:network"))
 
     testImplementation(libs.mockk)
     testImplementation(libs.kotlinx.coroutines.test)

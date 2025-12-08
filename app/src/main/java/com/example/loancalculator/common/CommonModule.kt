@@ -13,7 +13,7 @@ import org.koin.core.module.Module
 import org.koin.core.qualifier.named
 import org.koin.dsl.binds
 import org.koin.dsl.module
-import com.example.loancalculator.common.dispatchers.AppDispatchers
+import com.das.network.dispatchers.AppDispatchers
 import com.das.api.interceptor.NetworkConfiguration
 
 private const val SHARED_PREFERENCES_KEY = "loan_calculator"

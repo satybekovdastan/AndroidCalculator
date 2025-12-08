@@ -7,17 +7,17 @@ import com.example.api.model.LoanModel
 interface ILoanRepository {
     suspend fun sendApply(amount: Int, period: Int, totalRepayment: Int): LoanModel
 
-    fun loadTheme(): Int
+    suspend fun loadTheme(): Int
 
-    fun getLastAmount(): Float
+    suspend fun getLastAmount(): Float
 
-    fun getLastDuration(): Int
+    suspend fun getLastDuration(): Int
 
-    fun saveAmount(amount: Float)
+    suspend fun saveAmount(amount: Float)
 
-    fun saveDuration(duration: Int)
+    suspend fun saveDuration(duration: Int)
 
-    fun saveTheme(theme: Int)
+    suspend fun saveTheme(theme: Int)
 
-    fun getLastSelection(): Pair<Float, Int>?
+    suspend fun getLastSelection(): Pair<Float, Int>?
 }
