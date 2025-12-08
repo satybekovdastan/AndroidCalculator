@@ -43,15 +43,15 @@ class LoanRepository(
         cacheDataStore.getDuration()
     }
 
-    override suspend fun saveAmount(amount: Float) {
+    override suspend fun saveAmount(amount: Float)= withContext(coroutineDispatcher.io) {
         cacheDataStore.saveAmount(amount)
     }
 
-    override suspend fun saveDuration(duration: Int) {
+    override suspend fun saveDuration(duration: Int)= withContext(coroutineDispatcher.io) {
         cacheDataStore.saveDuration(duration)
     }
 
-    override suspend fun saveTheme(theme: Int) {
+    override suspend fun saveTheme(theme: Int)= withContext(coroutineDispatcher.io) {
         themeInteractor.setTheme(theme)
     }
 
